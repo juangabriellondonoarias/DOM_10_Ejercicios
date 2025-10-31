@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario con vadilacion</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+ <div class="contenedor">
+    <h1>Registro de Usuario</h1>
+
+    <form id="formulario" novalidate>
+      <label for="nombre">Nombre:</label>
+      <input type="text" id="nombre" placeholder="Ingresa tu nombre">
+      <small class="error" id="error-nombre"></small>
+
+      <label for="correo">Correo:</label>
+      <input type="email" id="correo" placeholder="Ingresa tu correo">
+      <small class="error" id="error-correo"></small>
+
+      <label for="password">Contraseña:</label>
+      <input type="password" id="password" placeholder="Ingresa tu Contraseña">
+      <small class="error" id="error-password"></small>
+
+      <button type="submit">Registrarse</button>
+    </form>
+
+    <p id="mensaje-exito" class="exito oculto"> Registro completado correctamente.</p>
+  </div>
+</body>
+<script src="./script.js"></script>
+</html>

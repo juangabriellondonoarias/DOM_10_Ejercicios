@@ -1,0 +1,68 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: steelblue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 100vh;
+}
+
+.tar{
+    background-color: rgb(230, 255, 90);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+input{
+    border: 1px solid black;
+    border-radius: 5px;
+    padding: 8px 10px;
+    margin-bottom: 10px;
+} 
+
+.btnAgregar{
+    background-color: blueviolet;
+    border: 0;
+    padding: 8px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    color: white;
+}
+
+h1{
+    color: white;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.tarea-item{
+    color: rgb(0, 0, 0);
+    list-style: none;
+    font-size: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+li{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    margin-top: 3px;
+}
+
+.btn-eliminar{
+    border: 0;
+    background-color: rgb(255, 40, 40);
+    padding: 8px 27px;
+    border-radius: 5px;
+    cursor: pointer;
+    color: white;
+}
+
+p{
+    font-family: Arial, Helvetica, sans-serif;
+}

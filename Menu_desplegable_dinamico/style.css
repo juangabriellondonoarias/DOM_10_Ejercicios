@@ -1,0 +1,64 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #4b6cb7, #182848);
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.menu {
+  background: rgba(103, 131, 173, 0.295);
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.4);
+  padding: 20px;
+  width: 250px;
+}
+
+.menu-item {
+  margin-bottom: 10px;
+}
+
+.menu-btn {
+  width: 100%;
+  background: rgba(255,255,255,0.2);
+  border: none;
+  color: white;
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.menu-btn:hover {
+  background: rgba(255,255,255,0.4);
+}
+
+.submenu {
+  list-style: none;
+  padding-left: 15px;
+  margin: 0;
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.4s ease, opacity 0.3s ease;
+  opacity: 0;
+}
+
+.submenu li {
+  background: rgba(255,255,255,0.15);
+  margin: 5px 0;
+  padding: 8px;
+  border-radius: 6px;
+  transition: background 0.3s;
+}
+
+.submenu li:hover {
+  background: rgba(255,255,255,0.35);
+}
+
+.submenu.activo {
+  max-height: 200px;
+  opacity: 1;
+}

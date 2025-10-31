@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Interativo</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+     <div class="contenedor">
+    <h1>Quiz Interactivo</h1>
+
+    <div id="quiz">
+      <div id="pregunta-contenedor">
+        <h2 id="pregunta-texto"></h2>
+        <div id="opciones"></div>
+      </div>
+
+      <div id="info">
+        <p>Pregunta <span id="numero-pregunta"></span> de <span id="total-preguntas"></span></p>
+        <p>Puntaje: <span id="puntaje"></span></p>
+      </div>
+
+      <div id="barra-progreso">
+        <div id="progreso"></div>
+      </div>
+
+      <button id="btn-siguiente">Siguiente</button>
+    </div>
+
+    <div id="resultado" class="oculto">
+      <h2>Quiz terminado</h2>
+      <p>Tu puntaje final es: <span id="puntaje-final"></span></p>
+      <button id="btn-reiniciar">Reiniciar</button>
+    </div>
+  </div>
+</body>
+<script src="./script.js"></script>
+</html>

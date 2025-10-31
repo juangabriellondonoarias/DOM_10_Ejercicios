@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeria con Ampliacion</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Galería Con Ampliacion</h1>
+
+        <div id="visor-principal-container">
+            <img id="visor-principal" src="assets/descarga (1).jpeg" alt="Imagen ampliada" class="ampliada">
+            <p>Haz clic en una miniatura para verla aquí.</p>
+        </div>
+
+        <hr>
+
+        <h2>Miniaturas</h2>
+
+        <div id="galeria-miniaturas">
+            
+            <img 
+                src="assets/descarga (1).jpeg"
+                data-full-src="assets/descarga (1).jpeg" 
+                alt="Miniatura de la Imagen 1" 
+                class="miniatura"
+            >
+
+            
+            <img 
+                src="assets/descarga.jpeg" 
+                data-full-src="assets/descarga.jpeg"
+                alt="Miniatura de la Imagen 2" 
+                class="miniatura"
+            >
+            
+            <img 
+                src="assets/todo.jpeg" 
+                data-full-src="assets/todo.jpeg"
+                alt="Miniatura de la Imagen 3" 
+                class="miniatura"
+            >
+
+        </div>
+    </div>
+    
+    <div id="modal" class="modal">
+        <span id="btn-cerrar-modal" class="btn-cerrar">&times;</span>
+        <img id="imagen-modal" src="" alt="Imagen ampliada en modal" class="modal-content">
+    </div>
+</body>
+<script src="./script.js"></script>
+</html>
